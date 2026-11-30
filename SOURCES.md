@@ -30,7 +30,7 @@ Sitio de muestra no oficial. Los textos salen de las redes públicas de MetamorF
 | "Haz que tu próximo detalle hable por ti." (cierre) | Publicación de Facebook |
 | Dirección: Calle Rancho Grande, Panajachel, Sololá, Guatemala · Lago de Atitlán | Publicaciones de Facebook y ficha pública |
 | Enlace "Cómo llegar" a https://www.google.com/maps/search/?api=1&query=14.74072,-91.156159 | Coordenadas de la ficha pública (exa.ai). No hay iframe de mapa. |
-| WhatsApp +502 4196-8972 (wa.me/50241968972) | Directorio de la Cámara de Comercio de Guatemala (teléfono +502 4196 8972). No viene de Facebook, donde aparece otro número (4300-3964, omitido). Mensajes prefijados redactados para la muestra. |
+| WhatsApp +502 4300-3964 (wa.me/50243003964) | Sus propias publicaciones de Facebook ("Realiza tu pedido al 4300-3964", "📲 4300 3964 Calle Rancho Grande"). Confirmado por Mateo Folgar como el número de la demo. Mensajes prefijados redactados para la muestra. |
 | Instagram https://www.instagram.com/metamor_flor/ · Facebook https://www.facebook.com/491223387417353 | Enlaces de la ficha pública y de Facebook |
 | Logo en cabecera y medallón del hero | Logo real: `assets/metamorflor-logo-640.webp` (fallback `assets/metamorflor-logo.jpg`) |
 | Favicon y touch icon | `assets/favicon.png`, `assets/apple-touch-icon.png` (del logo real) |
@@ -43,7 +43,7 @@ Sitio de muestra no oficial. Los textos salen de las redes públicas de MetamorF
 
 - Horario de atención (solo aparece en un agregador de terceros, sin confirmar).
 - Correo del directorio (personal).
-- Teléfono 4300-3964 que aparece en sus publicaciones. Se usa el WhatsApp +502 4196-8972 del directorio CCG.
+- Otro teléfono que aparece en el directorio CCG (distinto al de sus publicaciones). Se usa el 4300-3964 de sus publicaciones, confirmado por Mateo.
 - Direcciones "Plaza Brooklyn Place" y "Calle Frutal zona 2" (de terceros o del directorio, no coinciden). Se usa la de sus publicaciones.
 - Precios, productos específicos, envíos a domicilio, zonas de entrega, años de experiencia, testimonios y reseñas.
 - Fotografías reales o de stock. Todos los espacios de imagen son marcadores.
