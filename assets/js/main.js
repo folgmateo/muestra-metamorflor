@@ -1,8 +1,8 @@
 /* MetamorFlor · sitio de muestra. Interacciones.
    - Menú móvil sin dependencias.
    - Con GSAP y sin "reducir movimiento": el html recibe la clase "motion".
-     Entrada del hero, paralaje del logo, inclinación con el puntero (escritorio),
-     revelado de palabras al hacer scroll (solo color/opacidad), galería fijada en escritorio.
+     Entrada del hero, profundidad del logo (puntero y scroll), revelado de palabras (solo opacidad),
+     tarjetas con inclinación, galería fijada en escritorio.
    - Sin GSAP o con reducir movimiento: todo se ve en su estado final, sin pin ni movimiento.
    shortcut: Lenis solo en escritorio con puntero fino; el móvil usa el scroll nativo. */
 (function () {
@@ -58,42 +58,60 @@
 
   var mm = gsap.matchMedia();
 
-  /* Hero: entrada única al cargar */
+  /* Hero: entrada única al cargar, con los ornamentos apareciendo después del logo */
   var heroTl = gsap.timeline({ defaults: { ease: 'power3.out' } });
   heroTl
     .fromTo('.hero-kicker, .hero-title', { y: 36, opacity: 0 }, { y: 0, opacity: 1, duration: 1, stagger: 0.12 })
     .fromTo('.hero-lead, .hero-actions', { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.9, stagger: 0.1 }, '-=0.6')
-    .fromTo('.medallion', { scale: 0.92, opacity: 0 }, { scale: 1, opacity: 1, duration: 1.4 }, 0.1);
+    .fromTo('.medallion', { scale: 0.92, opacity: 0 }, { scale: 1, opacity: 1, duration: 1.4 }, 0.1)
+    .from('.halo', { opacity: 0, duration: 1.6 }, 0.2)
+    .from('.orn', { opacity: 0, duration: 1.2, stagger: 0.15 }, 0.7);
 
-  /* Hero: paralaje por planos (cada uno a distinta velocidad) */
-  gsap.to('.hero-stage', {
-    y: -90, ease: 'none',
-    scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true }
-  });
+  /* Hero: al hacer scroll el medallón se aleja y se reduce, con los ornamentos a distinta velocidad */
+  var heroScroll = { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true };
+  gsap.to('.hero-stage', { y: -90, scale: 0.9, ease: 'none', scrollTrigger: heroScroll });
+  gsap.to('.orn-a', { y: -160, ease: 'none', scrollTrigger: heroScroll });
+  gsap.to('.orn-b', { y: -60, ease: 'none', scrollTrigger: heroScroll });
+  gsap.to('.orn-c', { y: -240, ease: 'none', scrollTrigger: heroScroll });
 
-  /* Hero: inclinación con el puntero (solo ratón, suave) */
+  /* Hero (escritorio, puntero fino): inclinación del medallón y paralaje de los ornamentos.
+     Cada plano se mueve con una amplitud distinta; el exterior (.orn) es del scroll y el interior (.orn-svg) del puntero. */
   mm.add('(pointer: fine) and (min-width: 901px)', function () {
+    var hero = document.querySelector('.hero');
     var tilt = document.querySelector('.medallion-tilt');
+    var layers = [
+      { el: document.querySelector('.orn-a .orn-svg'), amp: 36 },
+      { el: document.querySelector('.orn-b .orn-svg'), amp: 18 },
+      { el: document.querySelector('.orn-c .orn-svg'), amp: 56 }
+    ];
     var rx = gsap.quickTo(tilt, 'rotationX', { duration: 0.9, ease: 'power3.out' });
     var ry = gsap.quickTo(tilt, 'rotationY', { duration: 0.9, ease: 'power3.out' });
+    var moves = layers.map(function (l) {
+      return { x: gsap.quickTo(l.el, 'x', { duration: 1.1, ease: 'power3.out' }),
+               y: gsap.quickTo(l.el, 'y', { duration: 1.1, ease: 'power3.out' }), amp: l.amp };
+    });
     function move(e) {
-      var r = tilt.getBoundingClientRect();
+      var r = hero.getBoundingClientRect();
       var px = (e.clientX - r.left) / r.width - 0.5;
       var py = (e.clientY - r.top) / r.height - 0.5;
       ry(px * 8);
       rx(py * -6);
+      moves.forEach(function (m, i) { m.x(px * m.amp * (i === 1 ? -1 : 1)); m.y(py * m.amp); });
     }
-    function reset() { rx(0); ry(0); }
-    tilt.addEventListener('pointermove', move);
-    tilt.addEventListener('pointerleave', reset);
+    function reset() {
+      rx(0); ry(0);
+      moves.forEach(function (m) { m.x(0); m.y(0); });
+    }
+    hero.addEventListener('pointermove', move);
+    hero.addEventListener('pointerleave', reset);
     return function () {
-      tilt.removeEventListener('pointermove', move);
-      tilt.removeEventListener('pointerleave', reset);
-      gsap.set(tilt, { clearProps: 'transform' });
+      hero.removeEventListener('pointermove', move);
+      hero.removeEventListener('pointerleave', reset);
+      gsap.set([tilt].concat(layers.map(function (l) { return l.el; })), { clearProps: 'transform' });
     };
   });
 
-  /* Manifiesto: cada palabra pasa de tenue a plena con el scroll.
+  /* Manifiesto: cada palabra pasa de tenue (0.25) a plena con el scroll.
      Solo cambia la opacidad; el texto no se mueve mientras se lee. */
   var manifesto = document.querySelector('.manifesto-text');
   if (manifesto) {
@@ -107,7 +125,7 @@
       if (i < words.length - 1) manifesto.appendChild(document.createTextNode(' '));
     });
     gsap.fromTo('.manifesto-text .w',
-      { opacity: 0.18 },
+      { opacity: 0.25 },
       {
         opacity: 1, ease: 'none', stagger: 0.12,
         scrollTrigger: { trigger: '.manifesto-text', start: 'top 80%', end: 'bottom 60%', scrub: true }
@@ -123,6 +141,42 @@
         { y: 28, opacity: 0 },
         { y: 0, opacity: 1, duration: 0.9, ease: 'power3.out', stagger: 0.08, clearProps: 'transform' });
     }
+  });
+
+  /* Tarjetas: entran con leve giro en profundidad (rotateX + translateZ), una sola vez */
+  ScrollTrigger.batch('.card', {
+    start: 'top 88%',
+    once: true,
+    onEnter: function (els) {
+      gsap.fromTo(els,
+        { y: 50, rotationX: 14, z: -60, opacity: 0 },
+        { y: 0, rotationX: 0, z: 0, opacity: 1, duration: 1, ease: 'power3.out', stagger: 0.12, clearProps: 'transform' });
+    }
+  });
+
+  /* Tarjetas (escritorio, ratón): inclinación sutil que sigue al puntero */
+  mm.add('(hover: hover) and (pointer: fine) and (min-width: 901px)', function () {
+    var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+    var handlers = cards.map(function (card) {
+      var rx = gsap.quickTo(card, 'rotationX', { duration: 0.6, ease: 'power3.out' });
+      var ry = gsap.quickTo(card, 'rotationY', { duration: 0.6, ease: 'power3.out' });
+      var move = function (e) {
+        var r = card.getBoundingClientRect();
+        ry(((e.clientX - r.left) / r.width - 0.5) * 6);
+        rx(((e.clientY - r.top) / r.height - 0.5) * -5);
+      };
+      var leave = function () { rx(0); ry(0); };
+      card.addEventListener('pointermove', move);
+      card.addEventListener('pointerleave', leave);
+      return { card: card, move: move, leave: leave };
+    });
+    return function () {
+      handlers.forEach(function (h) {
+        h.card.removeEventListener('pointermove', h.move);
+        h.card.removeEventListener('pointerleave', h.leave);
+      });
+      gsap.set(cards, { clearProps: 'transform' });
+    };
   });
 
   /* Galería: en escritorio la franja se fija y avanza en horizontal con el scroll. */

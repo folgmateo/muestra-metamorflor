@@ -18,7 +18,7 @@ Sitio de muestra no oficial. Los textos salen de las redes públicas de MetamorF
 | "Cuando inicié Metamorflor, soñaba con crear algo más que una floristería…" (manifiesto) | Publicación de Facebook, citada completa |
 | "Cada arreglo que sale de Metamorflor lleva una parte de nuestra historia…" | Publicación de Facebook |
 | "Flores premium. Vinos seleccionados. Detalles que hablan por ti." (encabezado de la sección Lo que ofrecemos) | Publicación de Facebook |
-| "Arreglos florales y ramos premium, pensados para cada momento." · "Vinos seleccionados con cuidado para acompañar la celebración." · "Tablas de quesos para compartir, armadas a tu gusto." | Resumen de lo que ofrecen (arreglos, vinos, tablas de quesos) según Facebook. Son frases redactadas para la muestra, no citas. |
+| "Arreglos florales y ramos premium, pensados para cada momento." · "Vinos seleccionados con cuidado para acompañar la celebración." · "Tablas de quesos para acompañar tus flores y vinos." | Resumen de lo que ofrecen (arreglos, vinos, tablas de quesos) según Facebook. Son frases redactadas para la muestra, no citas. El texto de quesos no afirma personalización, que no está confirmada. |
 | "Porque no se trata solo de regalar flores. Se trata de hacer sentir especial a alguien." | Publicación de Facebook |
 | Ocasiones: aniversarios, cumpleaños, sorpresas, "simplemente porque sí", Día de la Madre, a la medida | Descripción de Facebook ("aniversarios, cumpleaños, sorpresas o simplemente porque sí") y publicación del Día de la Madre |
 | "Las mejores sorpresas comienzan con un detalle. Un ramo en las manos. Una intención en el corazón." | Publicación de Facebook |
@@ -30,17 +30,20 @@ Sitio de muestra no oficial. Los textos salen de las redes públicas de MetamorF
 | "Haz que tu próximo detalle hable por ti." (cierre) | Publicación de Facebook |
 | Dirección: Calle Rancho Grande, Panajachel, Sololá, Guatemala · Lago de Atitlán | Publicaciones de Facebook y ficha pública |
 | Enlace "Cómo llegar" a https://www.google.com/maps/search/?api=1&query=14.74072,-91.156159 | Coordenadas de la ficha pública (exa.ai). No hay iframe de mapa. |
-| WhatsApp +502 4196-8972 (wa.me/50241968972) | Número del brief (directorio CCG y Facebook). Mensajes prefijados redactados para la muestra. |
+| WhatsApp +502 4196-8972 (wa.me/50241968972) | Directorio de la Cámara de Comercio de Guatemala (teléfono +502 4196 8972). No viene de Facebook, donde aparece otro número (4300-3964, omitido). Mensajes prefijados redactados para la muestra. |
 | Instagram https://www.instagram.com/metamor_flor/ · Facebook https://www.facebook.com/491223387417353 | Enlaces de la ficha pública y de Facebook |
 | Logo en cabecera y medallón del hero | Logo real: `assets/metamorflor-logo-640.webp` (fallback `assets/metamorflor-logo.jpg`) |
 | Favicon y touch icon | `assets/favicon.png`, `assets/apple-touch-icon.png` (del logo real) |
 | Galería, tarjetas de Lo que ofrecemos | Marcadores "Foto de ejemplo" (degradado vino/rosa, sin fotografías) |
+| "Espacios reservados para las fotos de sus arreglos." (subtítulo de Galería) | Redacción de la muestra. No afirma que la marca no tenga fotos. |
+| Números 01, 02, 03 en las tarjetas | Decorativos (orden de presentación); no son datos. |
+| Ornamentos (mariposa, pétalos), ondas del lago, iconos de redes, "Desliza" | Dibujos SVG y texto de interfaz propios de la muestra. |
 
 ## Omitido a propósito
 
 - Horario de atención (solo aparece en un agregador de terceros, sin confirmar).
 - Correo del directorio (personal).
-- Teléfono 4300-3964 que aparece en sus publicaciones. Se usa el WhatsApp +502 4196-8972 indicado en el brief.
+- Teléfono 4300-3964 que aparece en sus publicaciones. Se usa el WhatsApp +502 4196-8972 del directorio CCG.
 - Direcciones "Plaza Brooklyn Place" y "Calle Frutal zona 2" (de terceros o del directorio, no coinciden). Se usa la de sus publicaciones.
 - Precios, productos específicos, envíos a domicilio, zonas de entrega, años de experiencia, testimonios y reseñas.
 - Fotografías reales o de stock. Todos los espacios de imagen son marcadores.
