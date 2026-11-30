@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="es" class="no-js">
+<head>
+  <!-- Sitio de muestra: propuesta no oficial para MetamorFlor. Textos tomados de sus redes públicas (ver SOURCES.md). -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>MetamorFlor · Flores, vinos y quesos en Panajachel</title>
+  <meta name="description" content="MetamorFlor, boutique de flores, vinos y tablas de quesos en Panajachel, Lago de Atitlán, Guatemala. Arreglos hechos a la medida para cada ocasión.">
+  <meta name="theme-color" content="#300115">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_GT">
+  <meta property="og:title" content="MetamorFlor · Flores, vinos y quesos en Panajachel">
+  <meta property="og:description" content="Flores · Vinos · Quesos. Detalles que hablan por ti, en Panajachel, Lago de Atitlán.">
+  <meta property="og:image" content="assets/metamorflor-logo.jpg">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/gsap.min.js"></script>
+  <script defer src="assets/js/ScrollTrigger.min.js"></script>
+  <script defer src="assets/js/lenis.min.js"></script>
+  <script defer src="assets/js/main.js"></script>
+  <script>document.documentElement.className = 'js';</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Ir al contenido</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="MetamorFlor, inicio">
+        <picture class="brand-mark">
+          <source type="image/webp" srcset="assets/metamorflor-logo-640.webp">
+          <img src="assets/metamorflor-logo.jpg" width="44" height="44" alt="">
+        </picture>
+        <span class="brand-name">MetamorFlor</span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <ul>
+          <li><a href="#ofrecemos">Lo que ofrecemos</a></li>
+          <li><a href="#ocasiones">Ocasiones</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#visitanos">Visítanos</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-small header-wa" href="https://wa.me/50241968972?text=Hola%20MetamorFlor%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener">WhatsApp</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-panel">
+        <span class="menu-toggle-lines" aria-hidden="true"></span>
+        <span class="sr-only">Menú</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="menu-panel" id="menu-panel" hidden>
+    <nav aria-label="Móvil">
+      <ul>
+        <li><a href="#ofrecemos">Lo que ofrecemos</a></li>
+        <li><a href="#ocasiones">Ocasiones</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#visitanos">Visítanos</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary" href="https://wa.me/50241968972?text=Hola%20MetamorFlor%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+  </div>
+
+  <main id="main">
+
+    <!-- 1. Hero: logo con profundidad -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker">Flores · Vinos · Quesos</p>
+          <h1 id="hero-title" class="hero-title">MetamorFlor</h1>
+          <p class="hero-lead">Hay emociones que las palabras no siempre logran expresar… pero las flores sí.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-large" href="https://wa.me/50241968972?text=Hola%20MetamorFlor%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener">Haz tu pedido por WhatsApp</a>
+            <a class="btn btn-ghost" href="#ocasiones">Ver ocasiones</a>
+          </div>
+        </div>
+
+        <div class="hero-stage" aria-hidden="true">
+          <div class="medallion-tilt">
+            <div class="medallion">
+              <picture>
+                <source type="image/webp" srcset="assets/metamorflor-logo-640.webp">
+                <img src="assets/metamorflor-logo.jpg" width="800" height="800" alt="">
+              </picture>
+            </div>
+          </div>
+          <span class="ring ring-a"></span>
+          <span class="ring ring-b"></span>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#historia"><span class="sr-only">Seguir leyendo</span></a>
+    </section>
+
+    <!-- 2. Manifiesto -->
+    <section class="section manifesto" id="historia" aria-labelledby="historia-title">
+      <div class="wrap narrow">
+        <h2 id="historia-title" class="sr-only">Nuestra historia</h2>
+        <p class="manifesto-text">Cuando inicié Metamorflor, soñaba con crear algo más que una floristería. Soñaba con un lugar donde las flores, el vino y los detalles se convirtieran en experiencias capaces de emocionar, sorprender y crear recuerdos inolvidables.</p>
+        <p class="reveal manifesto-sub">Cada arreglo que sale de Metamorflor lleva una parte de nuestra historia, nuestra pasión y nuestro compromiso con la excelencia.</p>
+      </div>
+    </section>
+
+    <!-- 3. Lo que ofrecemos -->
+    <section class="section offer" id="ofrecemos" aria-labelledby="ofrecemos-title">
+      <div class="wrap">
+        <h2 id="ofrecemos-title" class="h2 reveal">Lo que ofrecemos</h2>
+        <p class="lead reveal">Flores premium. Vinos seleccionados. Detalles que hablan por ti.</p>
+        <ul class="card-grid">
+          <li class="card reveal">
+            <figure class="ph" role="img" aria-label="Foto de ejemplo: arreglo de flores">
+              <svg class="ph-flower" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1"><circle cx="20" cy="13" r="7"/><circle cx="27" cy="20" r="7"/><circle cx="20" cy="27" r="7"/><circle cx="13" cy="20" r="7"/></g></svg>
+              <span class="ph-label">Foto de ejemplo</span>
+            </figure>
+            <h3 class="card-title">Flores</h3>
+            <p>Arreglos florales y ramos premium, pensados para cada momento.</p>
+          </li>
+          <li class="card reveal">
+            <figure class="ph" role="img" aria-label="Foto de ejemplo: vinos">
+              <svg class="ph-flower" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1"><circle cx="20" cy="13" r="7"/><circle cx="27" cy="20" r="7"/><circle cx="20" cy="27" r="7"/><circle cx="13" cy="20" r="7"/></g></svg>
+              <span class="ph-label">Foto de ejemplo</span>
+            </figure>
+            <h3 class="card-title">Vinos</h3>
+            <p>Vinos seleccionados con cuidado para acompañar la celebración.</p>
+          </li>
+          <li class="card reveal">
+            <figure class="ph" role="img" aria-label="Foto de ejemplo: tabla de quesos">
+              <svg class="ph-flower" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1"><circle cx="20" cy="13" r="7"/><circle cx="27" cy="20" r="7"/><circle cx="20" cy="27" r="7"/><circle cx="13" cy="20" r="7"/></g></svg>
+              <span class="ph-label">Foto de ejemplo</span>
+            </figure>
+            <h3 class="card-title">Quesos</h3>
+            <p>Tablas de quesos para compartir, armadas a tu gusto.</p>
+          </li>
+        </ul>
+        <p class="reveal center-cta"><a class="btn btn-ghost" href="https://wa.me/50241968972?text=Hola%20MetamorFlor%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20arreglos" target="_blank" rel="noopener">Preguntar por WhatsApp</a></p>
+      </div>
+    </section>
+
+    <!-- 4. Ocasiones -->
+    <section class="section occasions" id="ocasiones" aria-labelledby="ocasiones-title">
+      <div class="wrap">
+        <h2 id="ocasiones-title" class="h2 reveal">Para cada ocasión</h2>
+        <p class="lead reveal">Porque no se trata solo de regalar flores. Se trata de hacer sentir especial a alguien.</p>
+        <ul class="occasion-list">
+          <li class="reveal"><h3>Aniversarios</h3><p>Para celebrar lo que han construido juntos.</p></li>
+          <li class="reveal"><h3>Cumpleaños</h3><p>Un detalle pensado para quien cumple años.</p></li>
+          <li class="reveal"><h3>Sorpresas</h3><p>Las mejores sorpresas comienzan con un detalle. Un ramo en las manos. Una intención en el corazón.</p></li>
+          <li class="reveal"><h3>Simplemente porque sí</h3><p>No hace falta una fecha especial para decir lo que sientes.</p></li>
+          <li class="reveal"><h3>Día de la Madre</h3><p>Tú eliges las flores… nosotros nos encargamos de convertirlas en un arreglo inolvidable.</p></li>
+          <li class="reveal"><h3>A la medida</h3><p>Sorprende con algo hecho a su medida.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. Galería: franja horizontal fijada en escritorio, deslizable en móvil -->
+    <section class="gallery" id="galeria" aria-labelledby="galeria-title">
+      <div class="gallery-pin">
+        <div class="wrap gallery-head">
+          <h2 id="galeria-title" class="h2">Galería</h2>
+          <p class="gallery-note">Marcadores de ejemplo: aún no hay fotos de trabajos de MetamorFlor.</p>
+        </div>
+        <div class="gallery-stage">
+          <ul class="gallery-track">
+            <li><figure class="ph ph-tall" role="img" aria-label="Foto de ejemplo: ramo"><svg class="ph-flower" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1"><circle cx="20" cy="13" r="7"/><circle cx="27" cy="20" r="7"/><circle cx="20" cy="27" r="7"/><circle cx="13" cy="20" r="7"/></g></svg><span class="ph-label">Foto de ejemplo</span></figure></li>
+            <li><figure class="ph ph-tall" role="img" aria-label="Foto de ejemplo: mesa de celebración"><svg class="ph-flower" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1"><circle cx="20" cy="13" r="7"/><circle cx="27" cy="20" r="7"/><circle cx="20" cy="27" r="7"/><circle cx="13" cy="20" r="7"/></g></svg><span class="ph-label">Foto de ejemplo</span></figure></li>
+            <li><figure class="ph ph-tall" role="img" aria-label="Foto de ejemplo: tabla de quesos"><svg class="ph-flower" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1"><circle cx="20" cy="13" r="7"/><circle cx="27" cy="20" r="7"/><circle cx="20" cy="27" r="7"/><circle cx="13" cy="20" r="7"/></g></svg><span class="ph-label">Foto de ejemplo</span></figure></li>
+            <li><figure class="ph ph-tall" role="img" aria-label="Foto de ejemplo: vino"><svg class="ph-flower" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1"><circle cx="20" cy="13" r="7"/><circle cx="27" cy="20" r="7"/><circle cx="20" cy="27" r="7"/><circle cx="13" cy="20" r="7"/></g></svg><span class="ph-label">Foto de ejemplo</span></figure></li>
+            <li><figure class="ph ph-tall" role="img" aria-label="Foto de ejemplo: detalle de regalo"><svg class="ph-flower" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1"><circle cx="20" cy="13" r="7"/><circle cx="27" cy="20" r="7"/><circle cx="20" cy="27" r="7"/><circle cx="13" cy="20" r="7"/></g></svg><span class="ph-label">Foto de ejemplo</span></figure></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Cita grande -->
+    <section class="section quote" aria-labelledby="cita-title">
+      <div class="wrap narrow quote-inner">
+        <h2 id="cita-title" class="sr-only">Nuestra promesa</h2>
+        <svg class="butterfly-small" viewBox="0 0 120 100" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true" focusable="false">
+          <path d="M60 50 C40 10 5 5 8 35 C10 55 40 60 60 50 Z"/>
+          <path d="M60 54 C45 62 18 70 24 84 C30 96 50 82 60 60"/>
+          <path d="M60 50 C80 10 115 5 112 35 C110 55 80 60 60 50 Z"/>
+          <path d="M60 54 C75 62 102 70 96 84 C90 96 70 82 60 60"/>
+          <path d="M60 30 L60 76"/>
+        </svg>
+        <p class="big-quote reveal">El arte de regalar, elevado a su máxima expresión.</p>
+      </div>
+    </section>
+
+    <!-- 7. Visítanos -->
+    <section class="section visit" id="visitanos" aria-labelledby="visitanos-title">
+      <div class="wrap visit-grid">
+        <div class="reveal">
+          <h2 id="visitanos-title" class="h2">Visítanos</h2>
+          <p class="address">Calle Rancho Grande<br>Panajachel, Sololá, Guatemala</p>
+          <p class="muted">Lago de Atitlán</p>
+          <p class="visit-links">
+            <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=14.74072,-91.156159" target="_blank" rel="noopener">Cómo llegar<span class="sr-only"> (se abre en otra pestaña)</span></a>
+          </p>
+        </div>
+        <ul class="social reveal" aria-label="Redes sociales">
+          <li><a href="https://www.instagram.com/metamor_flor/" target="_blank" rel="noopener">Instagram · @metamor_flor<span class="sr-only"> (se abre en otra pestaña)</span></a></li>
+          <li><a href="https://www.facebook.com/491223387417353" target="_blank" rel="noopener">Facebook · MetamorFlor<span class="sr-only"> (se abre en otra pestaña)</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 8. CTA final -->
+    <section class="section close" id="contacto" aria-labelledby="cierre-title">
+      <div class="wrap narrow center">
+        <h2 id="cierre-title" class="close-title reveal">Haz que tu próximo detalle hable por ti.</h2>
+        <a class="btn btn-primary btn-large reveal" href="https://wa.me/50241968972?text=Hola%20MetamorFlor%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-brand">MetamorFlor · Flores - Vinos - Quesos</p>
+      <p class="footer-note">Sitio de muestra no oficial. Las imágenes son marcadores "Foto de ejemplo".</p>
+      <ul class="footer-social">
+        <li><a href="https://www.instagram.com/metamor_flor/" target="_blank" rel="noopener">Instagram<span class="sr-only"> (se abre en otra pestaña)</span></a></li>
+        <li><a href="https://www.facebook.com/491223387417353" target="_blank" rel="noopener">Facebook<span class="sr-only"> (se abre en otra pestaña)</span></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <a class="float-wa" href="https://wa.me/50241968972?text=Hola%20MetamorFlor%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true" class="icon"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.1c-.25.7-1.44 1.34-1.98 1.38-.5.04-1.14.06-1.84-.12-.42-.11-.97-.25-1.67-.56-2.94-1.27-4.86-4.23-5-4.43-.15-.2-1.19-1.58-1.19-3.02 0-1.43.75-2.14 1.02-2.43.27-.3.58-.37.78-.37h.56c.18 0 .42-.07.66.5.25.6.84 2.07.92 2.22.07.15.12.33.02.53-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.6.17.3.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.71.81 2 .96.3.15.5.22.57.35.07.12.07.72-.18 1.42z"/></svg>
+  </a>
+
+  <div class="sample-pill" role="note">Sitio de muestra</div>
+</body>
+</html>
